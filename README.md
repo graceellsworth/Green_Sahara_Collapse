@@ -116,7 +116,7 @@ The expected directory structure is:
 
 ### 5.1. Breakpoint and hysteresis analyses
 
-Breakpoint analyses are performed separately for each grid cell and for the regional mean. Segmented regression models are fitted to vegetation time series and to vegetation cover against insolation, precipitation and temperature.
+Breakpoint analyses are performed separately for each grid cell and for the regional mean. Segmented regression models are fitted to vegetation time series and to vegetation cover against insolation seasonal cycle index (SCI), precipitation and temperature.
 
 Models allowing for zero, one or two breakpoints are compared using the Bayesian Information Criterion (BIC). The same approach is applied to the forward and reverse simulations.
 
@@ -163,7 +163,7 @@ The scripts generate intermediate and final outputs used in the manuscript and s
 - Breakpoint estimates for individual grid cells and regional means.
     - For per-unit-time (saved in Time folder) and per-unit-stress (saved in Stress folder)
     - Includes breakpoint plots for individual grid cells, full area means, and combined plots with panels for individual grid cells arranged geographically
-- Hysteresis loop areas for vegetation–insolation, vegetation–precipitation and vegetation–temperature relationships.
+- Hysteresis loop areas for vegetation–insolation SCI, vegetation–precipitation and vegetation–temperature relationships.
     - Saved in the folder Hysteresis loops
     - Includes plots showing hysteresis loop areas for individual grid cells, full area means, and combined plots with panels for individual grid cells arranged geographically  
 - Results from the 18 multivariate spatial autocorrelation sensitivity analyses.
