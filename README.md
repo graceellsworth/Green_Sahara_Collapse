@@ -3,7 +3,7 @@
 
 ## 1. Overview
 
-This repository contains the R code and input data required to reproduce the analyses presented in:
+This repository contains the R code and details to download input data required to reproduce the analyses presented in:
 
 **The collapse of the Green Sahara reveals fragmented terrestrial tipping dynamics**
 
@@ -21,9 +21,11 @@ The code also includes analyses of precipitation and surface air temperature, in
 
 ## 2. Repository contents
 
-The repository contains the following input data and R scripts.
+The repository contains the R scripts and descriptions of the input data.
 
 ### Input data
+The input data can be downloaded from Zenodo here: **DOI:** 10.5281/zenodo.25425537
+
 
 | File | Description |
 |---|---|
@@ -78,7 +80,7 @@ Repeat this for any other packages that are not already installed.
 The scripts include code to create additional directories required to store intermediate and final outputs. These directories are created automatically if they do not already exist.
 
 **Before running the scripts:**
-1. Download 5 datasets (listed above) and copy into a folder called input data (if not already included) add to new folder titled Green_sahara_collapse
+1. Download 5 datasets from zenodo (link above) and copy into a folder called input data (if not already included) add to new folder titled Green_sahara_collapse
 2. Download R script (titled: Green_sahara_collapse_R_code)
 3. Create new R project
 4. Copy both the Green_sahara_collapse folder (with datasets included) and R script into the same folder as the new R project
